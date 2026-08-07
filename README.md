@@ -1,7 +1,7 @@
 # Passive Acoustic OSA Screening: ML Pipeline with Explainable AI
 
-**Status**: 🔄 Ongoing Research (2025–Present)  
-**Advisor**: Dr. Deba Prasad Dash | **Institution**: TIET, Patiala  
+**Status**: 🔄 Ongoing Research (2025–2026)  
+**Advisor**: Dr. Rashi Malhotra  
 **Focus**: Non-invasive obstructive sleep apnea (OSA) detection via acoustic biomarkers + interpretable ML
 
 ---
