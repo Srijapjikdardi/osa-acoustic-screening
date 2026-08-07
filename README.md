@@ -1,6 +1,8 @@
 # Passive Acoustic OSA Screening: ML Pipeline with Explainable AI
 
-**Status**: 🔄 Ongoing Research (2025–2026)  
+**Status**: 🚧 Active research project.
+            Associated manuscript under preparation.
+            Technical details and complete documentation will be released following publication.
 **Advisor**: Dr. Rashi Malhotra  
 **Focus**: Non-invasive obstructive sleep apnea (OSA) detection via acoustic biomarkers + interpretable ML
 
